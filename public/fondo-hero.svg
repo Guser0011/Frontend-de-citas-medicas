@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900">
+  <defs>
+    <linearGradient id="cielo" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#bfe3f2"/>
+      <stop offset="1" stop-color="#eaf6fa"/>
+    </linearGradient>
+    <linearGradient id="fachada" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f8fbfc"/>
+      <stop offset="1" stop-color="#dce9ed"/>
+    </linearGradient>
+    <linearGradient id="vere" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1e6a77"/>
+      <stop offset="1" stop-color="#144d57"/>
+    </linearGradient>
+    <linearGradient id="cristal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8fc7d6"/>
+      <stop offset="1" stop-color="#4d95a6"/>
+    </linearGradient>
+    <linearGradient id="pasto" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#a7c98a"/>
+      <stop offset="1" stop-color="#7fae68"/>
+    </linearGradient>
+    <filter id="sombra" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="16" stdDeviation="18" flood-color="#0f3a44" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="900" fill="url(#cielo)"/>
+  <circle cx="1030" cy="130" r="74" fill="#fff4c7" opacity="0.85"/>
+  <circle cx="1030" cy="130" r="108" fill="#fff4c7" opacity="0.18"/>
+
+  <g fill="#ffffff" opacity="0.75">
+    <ellipse cx="180" cy="140" rx="86" ry="25"/>
+    <ellipse cx="235" cy="128" rx="62" ry="31"/>
+    <ellipse cx="128" cy="128" rx="54" ry="22"/>
+    <ellipse cx="860" cy="95" rx="72" ry="21"/>
+    <ellipse cx="905" cy="84" rx="48" ry="25"/>
+  </g>
+
+  <path d="M0 620c150-70 300-55 450-10s330 45 480-5 210-35 270-10v305H0z" fill="url(#pasto)"/>
+  <path d="M0 735c190-35 360-18 540 12s380 22 660-22v175H0z" fill="#6f9f5c" opacity="0.55"/>
+
+  <g filter="url(#sombra)">
+    <rect x="176" y="350" width="848" height="390" rx="12" fill="url(#fachada)" stroke="#b7cdd3" stroke-width="3"/>
+    <rect x="244" y="238" width="712" height="502" rx="10" fill="url(#fachada)" stroke="#a9c4cb" stroke-width="3"/>
+    <rect x="230" y="218" width="740" height="34" rx="8" fill="url(#vere)"/>
+    <rect x="322" y="164" width="556" height="62" rx="10" fill="#ffffff" stroke="#1e6a77" stroke-width="4"/>
+
+    <g fill="#d94b4b">
+      <rect x="352" y="178" width="18" height="34" rx="3"/>
+      <rect x="341" y="189" width="40" height="12" rx="3"/>
+    </g>
+    <text x="388" y="205" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700" fill="#1e6a77" letter-spacing="2">CENTRO DE SALUD</text>
+    <text x="600" y="250" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#1e6a77" letter-spacing="6" text-anchor="middle">AURORA</text>
+
+    <g fill="url(#cristal)" stroke="#ffffff" stroke-width="5">
+      <rect x="292" y="292" width="112" height="92" rx="6"/>
+      <rect x="436" y="292" width="112" height="92" rx="6"/>
+      <rect x="652" y="292" width="112" height="92" rx="6"/>
+      <rect x="796" y="292" width="112" height="92" rx="6"/>
+      <rect x="210" y="400" width="92" height="88" rx="6"/>
+      <rect x="330" y="420" width="120" height="92" rx="6"/>
+      <rect x="486" y="420" width="120" height="92" rx="6"/>
+      <rect x="642" y="420" width="120" height="92" rx="6"/>
+      <rect x="798" y="420" width="120" height="92" rx="6"/>
+      <rect x="898" y="400" width="92" height="88" rx="6"/>
+    </g>
+
+    <g stroke="#ffffff" stroke-width="3" opacity="0.65">
+      <path d="M348 292v92M292 338h112M492 292v92M436 338h112M708 292v92M652 338h112M852 292v92M796 338h112"/>
+      <path d="M390 420v92M330 466h120M546 420v92M486 466h120M702 420v92M642 466h120M858 420v92M798 466h120"/>
+    </g>
+
+    <rect x="500" y="548" width="200" height="192" rx="8" fill="url(#vere)"/>
+    <rect x="518" y="566" width="76" height="174" rx="4" fill="#5fa8b7" stroke="#d9f0f4" stroke-width="4"/>
+    <rect x="606" y="566" width="76" height="174" rx="4" fill="#5fa8b7" stroke="#d9f0f4" stroke-width="4"/>
+    <path d="M556 566v174M644 566v174" stroke="#e8f6f8" stroke-width="3"/>
+    <rect x="482" y="540" width="236" height="14" rx="7" fill="#0f4651"/>
+    <text x="600" y="660" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#ffffff" letter-spacing="3" text-anchor="middle">ATENCIÓN SUS</text>
+
+    <path d="M456 740h288l34 34H422z" fill="#c9d8dc"/>
+    <path d="M422 774h356l34 34H388z" fill="#b7cbd0"/>
+    <path d="M388 808h424l40 40H348z" fill="#a8bec4"/>
+    <path d="M820 740l78 102h-46l-78-102z" fill="#d6e2e5" stroke="#9fb8be" stroke-width="3"/>
+  </g>
+
+  <g>
+    <rect x="104" y="500" width="22" height="230" rx="8" fill="#7a5a3c"/>
+    <circle cx="115" cy="460" r="86" fill="#4f9a5a"/>
+    <circle cx="70" cy="500" r="62" fill="#62ad6d"/>
+    <circle cx="160" cy="505" r="60" fill="#3f8d50"/>
+    <rect x="1080" y="500" width="22" height="230" rx="8" fill="#7a5a3c"/>
+    <circle cx="1091" cy="455" r="90" fill="#4f9a5a"/>
+    <circle cx="1042" cy="505" r="62" fill="#3f8d50"/>
+    <circle cx="1138" cy="500" r="58" fill="#62ad6d"/>
+  </g>
+
+  <g fill="#ffffff" opacity="0.9">
+    <circle cx="286" cy="742" r="17"/>
+    <circle cx="914" cy="742" r="17"/>
+  </g>
+  <g fill="#1e6a77">
+    <path d="M276 758h20v54h-20zM904 758h20v54h-20z"/>
+    <path d="M270 810h32v10h-32zM898 810h32v10h-32z"/>
+  </g>
+
+  <rect x="0" y="846" width="1200" height="54" fill="#d7e3e5" opacity="0.65"/>
+  <path d="M0 870h1200" stroke="#ffffff" stroke-width="4" stroke-dasharray="40 30" opacity="0.8"/>
+</svg>
